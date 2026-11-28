@@ -9,7 +9,7 @@
   </a>
 </p>
 
-<h3 align="center">🎯 Management Student | Vibe Coder | JKT48 Fanboy</h3>
+<h3 align="center">🎯 Vibe Coder | JKT48 Fanboy</h3>
 
 <p align="center">
   <!-- Profile Views Fix using pure Markdown to prevent HTML parser errors -->
@@ -55,11 +55,11 @@
 <h2 align="center"><img src="assets/about_me.gif" width="25px"/> About Me</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&random=false&width=500&lines=Management+student+%26+Vibe+Coder;WhatsApp+bots%2C+APIs+%26+web+projects;Learning+by+building+and+tinkering;A+little+code%2C+coffee+%26+JKT48" alt="About me Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&random=false&width=500&lines=Vibe+Coder;WhatsApp+bots%2C+APIs+%26+web+projects;Learning+by+building+and+tinkering;A+little+code%2C+coffee+%26+JKT48" alt="About me Typing SVG" />
 </p>
 
 ```
-🎓  Management student & Vibe Coder from Indonesia
+🎓  JKT48 Fans & Vibe Coder from Indonesia
 💻  Tinkering with WhatsApp bots, APIs, scrapers & web projects
 🌱  Learning JavaScript & TypeScript through personal projects
 ☕  Into gaming, coffee, and catching up on sleep
